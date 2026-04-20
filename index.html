@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Resume Analyzer Pro</h1>
+    <p>Analyze your resume against job descriptions instantly</p>
+</header>
+
+<div class="container">
+
+    <!-- Upload Box -->
+    <div class="upload-box" id="dropArea">
+        <p>📂 Drag & Drop Resume (PDF) or Click to Upload</p>
+        <input type="file" id="resumeInput" accept=".pdf">
+    </div>
+
+    <!-- Job Description -->
+    <textarea id="jobDesc" placeholder="Paste Job Description here..."></textarea>
+
+    <button onclick="analyzeResume()">Analyze Resume</button>
+
+    <!-- Progress -->
+    <div class="progress-section">
+        <div class="progress-bar">
+            <div id="progressBar"></div>
+        </div>
+        <h2 id="scoreText">Match Score: 0%</h2>
+    </div>
+
+    <!-- Results -->
+    <div class="results">
+        <div class="card">
+            <h3>✅ Matched Skills</h3>
+            <ul id="matchedList"></ul>
+        </div>
+
+        <div class="card">
+            <h3>❌ Missing Skills</h3>
+            <ul id="missingList"></ul>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
